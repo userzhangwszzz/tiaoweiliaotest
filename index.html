@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>调味料宝典 - 探索风味的无限可能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🌿 调味料宝典</a>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#categories">分类</a></li>
+                <li><a href="#featured">精选</a></li>
+                <li><a href="#pairing">搭配</a></li>
+                <li><a href="#tips">小贴士</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区 -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">探索调味料的世界</h1>
+            <p class="hero-subtitle">一勺香料，一味人生。从东方到西方，从经典到创新，<br>带您领略调味艺术的无穷魅力。</p>
+            <a href="#featured" class="btn-primary">开始探索</a>
+        </div>
+        <div class="hero-scroll">
+            <span>向下滚动</span>
+            <div class="scroll-icon">⌄</div>
+        </div>
+    </section>
+
+    <!-- 分类区 -->
+    <section id="categories" class="section categories">
+        <div class="container">
+            <h2 class="section-title">调味料分类</h2>
+            <p class="section-desc">了解不同种类的调味料，打开烹饪新世界的大门</p>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">🌶️</div>
+                    <h3>香料</h3>
+                    <p>花椒、八角、桂皮、丁香等干燥植物部位，赋予菜肴浓郁香气。</p>
+                    <span class="category-count">12+ 种</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌿</div>
+                    <h3>香草</h3>
+                    <p>罗勒、迷迭香、百里香、薄荷等新鲜或干燥叶片，清新提味。</p>
+                    <span class="category-count">10+ 种</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🫙</div>
+                    <h3>酱料</h3>
+                    <p>酱油、蚝油、豆瓣酱、鱼露等发酵调味品，鲜香浓郁。</p>
+                    <span class="category-count">15+ 种</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🫒</div>
+                    <h3>油脂</h3>
+                    <p>芝麻油、橄榄油、辣椒油等，提亮增香，画龙点睛。</p>
+                    <span class="category-count">8+ 种</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧂</div>
+                    <h3>基础调味</h3>
+                    <p>盐、糖、醋、味精等日常必备，百味之首。</p>
+                    <span class="category-count">10+ 种</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍯</div>
+                    <h3>复合调味料</h3>
+                    <p>五香粉、咖喱粉、十三香等混合配方，一撒即入味。</p>
+                    <span class="category-count">20+ 种</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精选调味料 -->
+    <section id="featured" class="section featured">
+        <div class="container">
+            <h2 class="section-title">精选调味料</h2>
+            <p class="section-desc">从厨房必备到异域风味，总有一款适合您</p>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="chinese">中式</button>
+                <button class="filter-btn" data-filter="western">西式</button>
+                <button class="filter-btn" data-filter="asian">东南亚</button>
+                <button class="filter-btn" data-filter="japanese">日韩</button>
+            </div>
+            <div class="spice-grid">
+                <!-- 中式 -->
+                <div class="spice-card" data-category="chinese">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #8B0000, #DC143C);">
+                        <span class="spice-emoji">🫘</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">中式</span>
+                        <h3>郫县豆瓣酱</h3>
+                        <p>川菜之魂，以蚕豆和辣椒发酵而成，色泽红亮、酱香浓郁，是麻婆豆腐、回锅肉的灵魂所在。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>咸鲜辣</span>
+                            <span><strong>用法：</strong>炒制、炖煮</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="chinese">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #B8860B, #DAA520);">
+                        <span class="spice-emoji">⭐</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">中式</span>
+                        <h3>八角</h3>
+                        <p>又称大茴香，形如星芒，甘甜浓郁。红烧肉的标配，去腥增香，是卤水的核心香料。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>甘甜辛香</span>
+                            <span><strong>用法：</strong>卤制、红烧</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="chinese">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #8B4513, #A0522D);">
+                        <span class="spice-emoji">🌶️</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">中式</span>
+                        <h3>花椒</h3>
+                        <p>川菜麻辣风味的来源，带来独特的"麻"感。红花椒香麻，青花椒清麻，各有千秋。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>麻辣清香</span>
+                            <span><strong>用法：</strong>爆炒、油泼</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 西式 -->
+                <div class="spice-card" data-category="western">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #2E8B57, #3CB371);">
+                        <span class="spice-emoji">🌿</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">西式</span>
+                        <h3>迷迭香</h3>
+                        <p>地中海风味的代表，松木般的清香。与羊肉、烤土豆是绝配，亦可用于佛卡夏面包。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>松木清香</span>
+                            <span><strong>用法：</strong>烤制、腌渍</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="western">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #556B2F, #6B8E23);">
+                        <span class="spice-emoji">🌱</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">西式</span>
+                        <h3>百里香</h3>
+                        <p>法式烹饪的基础香草，温和不抢味。适合慢炖汤品、烩菜，与鸡肉、海鲜相得益彰。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>温和辛香</span>
+                            <span><strong>用法：</strong>炖煮、调味</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="western">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #800020, #A52A2A);">
+                        <span class="spice-emoji">🧅</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">西式</span>
+                        <h3>黑胡椒</h3>
+                        <p>世界使用最广泛的香料，辛辣带果香。现磨最佳，几乎适用于所有咸味菜肴。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>辛辣果香</span>
+                            <span><strong>用法：</strong>通用调味</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 东南亚 -->
+                <div class="spice-card" data-category="asian">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #DAA520, #FFD700);">
+                        <span class="spice-emoji">🍛</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">东南亚</span>
+                        <h3>咖喱粉</h3>
+                        <p>混合多种香料的复合调味品，印度、泰国、日本各有配方。层次丰富，温暖辛香。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>复合辛香</span>
+                            <span><strong>用法：</strong>炖煮、炒制</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="asian">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #CD853F, #DEB887);">
+                        <span class="spice-emoji">🥥</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">东南亚</span>
+                        <h3>鱼露</h3>
+                        <p>以鱼虾发酵制成的琥珀色液体，鲜味十足。泰国菜、越南菜的灵魂调味品。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>咸鲜美</span>
+                            <span><strong>用法：</strong>蘸食、调味</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="asian">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #228B22, #32CD32);">
+                        <span class="spice-emoji">🍃</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">东南亚</span>
+                        <h3>香茅</h3>
+                        <p>柠檬般清新香气，东南亚料理的标志性香草。冬阴功汤、海南鸡饭的必备。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>柠檬清香</span>
+                            <span><strong>用法：</strong>煮汤、腌渍</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 日韩 -->
+                <div class="spice-card" data-category="japanese">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #B22222, #CD5C5C);">
+                        <span class="spice-emoji">🍶</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">日韩</span>
+                        <h3>味噌</h3>
+                        <p>大豆发酵的日式酱料，分红味噌和白味噌。味噌汤、味噌拉面的基底，鲜香醇厚。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>鲜咸醇厚</span>
+                            <span><strong>用法：</strong>煮汤、腌渍</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spice-card" data-category="japanese">
+                    <div class="spice-img" style="background: linear-gradient(135deg, #2F4F4F, #008080);">
+                        <span class="spice-emoji">🌊</span>
+                    </div>
+                    <div class="spice-info">
+                        <span class="spice-tag">日韩</span>
+                        <h3>韩式辣酱</h3>
+                        <p>辣椒粉与糯米发酵的韩式酱料，甜辣适中。拌饭、炒年糕、韩式炸鸡的经典搭配。</p>
+                        <div class="spice-meta">
+                            <span><strong>风味：</strong>甜辣鲜</span>
+                            <span><strong>用法：</strong>拌食、炒制</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 搭配指南 -->
+    <section id="pairing" class="section pairing">
+        <div class="container">
+            <h2 class="section-title">调味搭配指南</h2>
+            <p class="section-desc">掌握经典搭配，让每道菜都恰到好处</p>
+            <div class="pairing-grid">
+                <div class="pairing-card">
+                    <div class="pairing-header">
+                        <span class="pairing-emoji">🥩</span>
+                        <h3>红肉料理</h3>
+                    </div>
+                    <div class="pairing-body">
+                        <div class="pairing-item">
+                            <strong>牛肉</strong>
+                            <span>黑胡椒 + 迷迭香 + 大蒜</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>羊肉</strong>
+                            <span>孜然 + 花椒 + 薄荷</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>猪肉</strong>
+                            <span>八角 + 桂皮 + 冰糖</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-header">
+                        <span class="pairing-emoji">🐔</span>
+                        <h3>禽肉料理</h3>
+                    </div>
+                    <div class="pairing-body">
+                        <div class="pairing-item">
+                            <strong>鸡肉</strong>
+                            <span>姜 + 葱 + 酱油</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>鸭肉</strong>
+                            <span>五香粉 + 甜面酱</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>火鸡</strong>
+                            <span>百里香 + 鼠尾草</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-header">
+                        <span class="pairing-emoji">🐟</span>
+                        <h3>海鲜料理</h3>
+                    </div>
+                    <div class="pairing-body">
+                        <div class="pairing-item">
+                            <strong>鱼类</strong>
+                            <span>姜丝 + 蒸鱼豉油</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>虾蟹</strong>
+                            <span>蒜蓉 + 黄油 + 柠檬</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>贝类</strong>
+                            <span>白葡萄酒 + 欧芹</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-header">
+                        <span class="pairing-emoji">🥬</span>
+                        <h3>蔬菜豆制品</h3>
+                    </div>
+                    <div class="pairing-body">
+                        <div class="pairing-item">
+                            <strong>绿叶蔬菜</strong>
+                            <span>蒜蓉 + 蚝油</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>豆腐</strong>
+                            <span>豆瓣酱 + 花椒粉</span>
+                        </div>
+                        <div class="pairing-item">
+                            <strong>菌菇</strong>
+                            <span>黄油 + 黑胡椒</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 小贴士 -->
+    <section id="tips" class="section tips">
+        <div class="container">
+            <h2 class="section-title">调味小贴士</h2>
+            <p class="section-desc">掌握这些技巧，让您的厨艺更上一层楼</p>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-number">01</div>
+                    <h3>先爆香，后调味</h3>
+                    <p>干香料（花椒、八角等）先用小火煸炒出香味，再下其他食材，能最大程度释放香气。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">02</div>
+                    <h3>新鲜优于干燥</h3>
+                    <p>香草类（罗勒、香菜等）宜在出锅前加入，长时间加热会使其香气挥发、颜色变暗。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">03</div>
+                    <h3>现磨香料更香</h3>
+                    <p>黑胡椒、孜然等整粒香料在使用前现磨，香气远比预磨粉浓郁持久。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">04</div>
+                    <h3>密封避光保存</h3>
+                    <p>香料应存放在密封容器中，置于阴凉干燥处，远离灶台热源，可延长保质期。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">05</div>
+                    <h3>少即是多</h3>
+                    <p>调味宜循序渐进，边尝边加。香料过多会掩盖食材本味，恰到好处才是最高境界。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">06</div>
+                    <h3>巧用油脂</h3>
+                    <p>许多香料的芳香物质是脂溶性的，用油煸炒或浸泡（如葱油、蒜油）能更好地萃取风味。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🌿 调味料宝典</h3>
+                    <p>致力于传播调味料文化与烹饪知识，<br>让每一餐都充满风味与惊喜。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速导航</h4>
+                    <ul>
+                        <li><a href="#categories">调味料分类</a></li>
+                        <li><a href="#featured">精选推荐</a></li>
+                        <li><a href="#pairing">搭配指南</a></li>
+                        <li><a href="#tips">调味技巧</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>热门调味料</h4>
+                    <ul>
+                        <li><a href="#">酱油</a></li>
+                        <li><a href="#">蚝油</a></li>
+                        <li><a href="#">花椒</a></li>
+                        <li><a href="#">咖喱</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>订阅我们的调味资讯</h4>
+                    <p>每周获取新的调味知识和食谱灵感</p>
+                    <form class="newsletter-form" onsubmit="return false;">
+                        <input type="email" placeholder="输入您的邮箱" required>
+                        <button type="submit" class="btn-subscribe">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 调味料宝典 · 保留所有权利</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
